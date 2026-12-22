@@ -13,9 +13,9 @@ Git hook separately.
 
 The tap tests native Apple Silicon and Intel macOS and x86_64 and ARM64 Linux
 on GitHub Actions. Intel macOS is covered by this project's matrix. Homebrew's
-platform support and package availability may differ. macOS source builds
-require Xcode 15 or later. On Linux the formula uses Homebrew Swift as a build
-and runtime dependency.
+platform support and package availability may differ. On macOS the standalone
+Command Line Tools with Swift 5.8.1 or newer are sufficient. On Linux the
+formula uses Homebrew Swift as a build and runtime dependency.
 
 ```sh
 brew update
